@@ -1,0 +1,11 @@
+USE master;
+GO
+
+CREATE DATABASE AirBnb;
+GO
+
+USE AirBnb;
+GO
+
+CREATE SCHEMA BRONZE;
+GO
